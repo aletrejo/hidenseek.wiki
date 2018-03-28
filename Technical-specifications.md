@@ -1,4 +1,4 @@
-# Hide and seek - Technical Specification
+# Hide and seek - Technical Specifications
 **Members:** <br/>
 Nathanael Bayew <br/>
 Alejandra Trejo<br/>
