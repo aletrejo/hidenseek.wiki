@@ -35,7 +35,7 @@ At the same time, we are interested in having the players be curious about the e
 <br />
 Ultimately, we would like players to think strategically about how to play the game so their chances of winning are the highest. We hope that by having a tense environment and a curiosity to explore the space players have found themselves in, players will start to create strategies that will ensure their hide and seek supremacy.   
 Are there any unusual aspects? Something that other projects in the same field don't have to take care of, but that you're experimenting with for the first time? Additional libraries, custom controllers, specific layout of the room in which the project will be presented, etc. This part is meant to show that you are not afraid to push boundaries of what exists, but that you are also aware of what you are doing.
-## Things that make our game \*special\*
+## Things that make our experience \*special\*
 Hide and Seek is a very physical game so we would like to replicate the physicality of the game in VR by allowing people to crouch, lean in or out of objects and use their entire body. This is something that not many VR experiences play with as the main interaction of players with their environment is usually done through their controllers. 
 <br />
 <br />
