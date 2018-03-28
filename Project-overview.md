@@ -1,10 +1,9 @@
-# Hide and seek - Project Overview   
 **Members:** <br/>
 Nathanael Bayew <br/>
 Alejandra Trejo<br/>
 Miha Klasinc
 <br/>
-## What is it?
+## What is our idea?
 The game we are creating is Hide and Seek yet it isn’t the usual type that you would see in a kindergarten playground. We wanted to make this game because of all of the memories we have from our childhoods yet we wanted to make an adapted version so that instead of a playground the setting is an office. 
 <br />
 <br />
