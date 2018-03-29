@@ -31,8 +31,8 @@ Miha Klasinc
 ## WEEKLY TASK LIST
 #### WEEK 9
 - *Miha:* Build up sound library and test collision sounds.
-- *Nate:*
-- *Ale:*
+- *Nate:* Look for 3D assets. 
+- *Ale:* Set up networked room. 
 #### WEEK 10
 - *Miha:* Find solutions for game-specific representations of movement - leaning, crouching
 - *Nate:*
