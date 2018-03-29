@@ -30,27 +30,27 @@ Miha Klasinc
 
 ## WEEKLY TASK LIST
 #### WEEK 9
-- *Miha:* Build the sound library
+- *Miha:* Build up sound library and test collision sounds.
 - *Nate:*
 - *Ale:*
 #### WEEK 10
-- *Miha:* Code the powerups
+- *Miha:* Find solutions for game-specific representations of movement - leaning, crouching
 - *Nate:*
 - *Ale:*
 #### WEEK 11
-- *Miha:* Keeping coding the powerups
+- *Miha:* Program intro/room enter scene.
 - *Nate:*
 - *Ale:*
 #### WEEK 12
-- *Miha:*
+- *Miha:* Program player-object interactions - e.g. moving chairs, trashbins around.
 - *Nate:*
 - *Ale:*
 #### WEEK 13
-- *Miha:*
+- *Miha:* Code the powerups (e.g. camera swaps) 
 - *Nate:*
 - *Ale:*
 #### WEEK 14
-- *Miha:* 
+- *Miha:* Implement user testing input
 - *Nate:*
 - *Ale:*
 
