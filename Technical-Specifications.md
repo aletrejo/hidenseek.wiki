@@ -31,26 +31,26 @@ Miha Klasinc
 ## WEEKLY TASK LIST
 #### WEEK 9
 - *Miha:* Build up sound library and test collision sounds.
-- *Nate:* Look for 3D assets. 
+- *Nate:* Set up networked room. 
 - *Ale:* Set up networked room. 
 #### WEEK 10
-- *Miha:* Find solutions for game-specific representations of movement - leaning, crouching
-- *Nate:*
-- *Ale:*
+- *Miha:* Particle systems.
+- *Nate:* Game Logic (win conditions: seeing the hider or timer expires)
+- *Ale:* Game Logic (win conditions: seeing the hider or timer expires)
 #### WEEK 11
-- *Miha:* Program intro/room enter scene.
-- *Nate:*
-- *Ale:*
+- *Miha:* Integrate particle systems and sound collision.
+- *Nate:* Playtesting
+- *Ale:* Playtesting
 #### WEEK 12
 - *Miha:* Program player-object interactions - e.g. moving chairs, trashbins around.
-- *Nate:*
-- *Ale:*
+- *Nate:* Power-ups / Game Balance for 4 players
+- *Ale:* Power-ups / Game Balance for 4 players
 #### WEEK 13
-- *Miha:* Code the powerups (e.g. camera swaps) 
-- *Nate:*
-- *Ale:*
+- *Miha:* Intro and outro
+- *Nate:* Playtesting
+- *Ale:* Playtesting
 #### WEEK 14
-- *Miha:* Implement user testing input
-- *Nate:*
-- *Ale:*
+- *Miha:* Debug
+- *Nate:* Debug
+- *Ale:* Debug
 
